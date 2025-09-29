@@ -1,0 +1,137 @@
+/* Media query for all devices  */
+
+
+/* ----- Mobile Devices (up to 600px) ----- */
+@media screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .nav-search {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .search-select,
+    .input-class,
+    .search-icon {
+        width: 100%;
+        border-radius: 0;
+        margin-bottom: 5px;
+    }
+
+    .shop-section {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .box {
+        width: 90%;
+        margin: 10px 0;
+    }
+
+    .panel-ops {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .panel-ops p {
+        padding: 5px;
+    }
+
+    .foot-panel2 {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .foot-list {
+        width: 100%;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .hero-msg {
+        font-size: 0.7rem;
+        padding: 8px;
+        height: auto;
+        text-align: center;
+    }
+}
+
+/* ----- Tablets (601px to 900px) ----- */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .nav-search {
+        width: 80%;
+    }
+
+    .input-class {
+        width: 100%;
+    }
+
+    .shop-section {
+        justify-content: center;
+        height: auto;
+    }
+
+    .box {
+        width: 45%;
+        margin: 10px;
+    }
+
+    .panel-ops {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .foot-panel2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .foot-list {
+        width: 45%;
+        margin: 10px;
+    }
+}
+
+/* ----- Small Desktops (901px to 1200px) ----- */
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+    .box {
+        width: 30%;
+        margin: 10px;
+    }
+
+    .nav-search {
+        width: 60%;
+    }
+
+    .input-class {
+        width: 100%;
+    }
+
+    .panel-ops {
+        width: 100%;
+        justify-content: space-around;
+    }
+}
+
+/* ----- Large Screens (1201px and up) ----- */
+@media screen and (min-width: 1201px) {
+    .box {
+        width: 23%;
+    }
+
+    .nav-search {
+        width: 50%;
+    }
+}
